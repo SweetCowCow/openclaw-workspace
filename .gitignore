@@ -1,0 +1,28 @@
+# Sensitive files
+.github_token
+*.pem
+*.key
+.env
+*.env
+secrets.json
+
+# Node
+node_modules/
+npm-debug.log
+
+# OpenClaw
+sessions/
+*.sock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Memory
+memory/
